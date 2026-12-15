@@ -10,8 +10,10 @@ header h1{margin:0 0 8px;font-size:2.4rem}header p{margin:0 0 24px;opacity:.9}
 .cross{font-size:3rem}
 .btn{display:inline-block;margin:6px;padding:12px 24px;border-radius:30px;text-decoration:none;font-weight:600;background:#fff;color:var(--d)}
 .btn.alt{background:transparent;color:#fff;border:2px solid #fff}
-section{max-width:960px;margin:auto;padding:48px 20px}h2{color:var(--d)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+section{max-width:1100px;margin:auto;padding:48px 20px}h2{color:var(--d)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}}
 .card{background:var(--l);border-radius:14px;padding:20px}.card h3{margin:0 0 8px;color:var(--g)}
 table{border-collapse:collapse;width:100%}td{padding:8px;border-bottom:1px solid #ddd}
 iframe{width:100%;height:380px;border:0;border-radius:14px}
