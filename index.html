@@ -30,13 +30,23 @@ iframe{width:100%;height:380px;border:0;border-radius:14px}
 #acilis h2{margin:0 0 6px}
 .igwrap{margin:8px 0 !important;gap:12px !important}
 .ig iframe{display:block}
+.hero{max-width:1100px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+.hr{min-height:340px}
+.hr iframe{display:block;width:100%;height:100%;min-height:340px;border:0;border-radius:14px;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.hr,.hr iframe{min-height:300px;height:300px}}
+header{padding:48px 20px}
+.durum{display:inline-block;margin:0 0 18px;padding:8px 18px;border-radius:30px;font-weight:700;background:#fff;color:#333}
+.durum.acik{background:#d9f7e4;color:#0a6b35}.durum.kapali{background:#ffe1e1;color:#a4161a}
 footer{background:var(--d);color:#fff;text-align:center;padding:20px;font-size:.9rem}
 </style></head><body>
-<header><div class="cross">⚕️</div><div class="trow"><a class="esign" href="tel:+905358901848" title="Eczane" aria-label="Eczane">E</a><h1 style="margin:0">Zeytinalanı Eczanesi</h1></div>
+<header><div class="hero"><div class="hl"><div class="cross">⚕️</div><div class="trow"><a class="esign" href="tel:+905358901848" title="Eczane" aria-label="Eczane">E</a><h1 style="margin:0">Zeytinalanı Eczanesi</h1></div>
 <p style="font-size:1.25rem;font-weight:600;margin:0 0 6px;opacity:1">Ecz. Mustafa Usta</p>
 <p>Köyceğiz / Muğla · Sağlığınız için yanınızdayız</p>
+<p style="margin:0 0 20px;font-size:1.05rem;line-height:1.7">📍 Zeytinalanı, Aziziye Sk. 27/C, 48800 Köyceğiz / Muğla<br>📞 <a href="tel:+905358901848" style="color:#fff;font-weight:600">0535 890 18 48</a></p>
+<div id="durum" class="durum">⏳ Çalışma durumu kontrol ediliyor…</div>
 <a class="btn" href="tel:+905358901848">📞 Hemen Ara</a>
-<a class="btn alt" href="https://www.google.com/maps/dir/?api=1&destination=Zeytinalanı+Eczanesi+Aziziye+Sk+27C+48800+Köyceğiz+Muğla" target="_blank" rel="noopener">📍 Yol Tarifi Al</a></header>
+<a class="btn alt" href="https://www.google.com/maps/dir/?api=1&destination=Zeytinalanı+Eczanesi+Aziziye+Sk+27C+48800+Köyceğiz+Muğla" target="_blank" rel="noopener">📍 Yol Tarifi Al</a><a class="btn alt" href="https://maps.apple.com/?daddr=Zeytinalanı+Eczanesi+Aziziye+Sk+27C+48800+Köyceğiz+Muğla">🍎 Apple Maps</a></div>
+<div class="hr"><iframe loading="lazy" src="https://www.google.com/maps?q=Zeytinalanı+Eczanesi+Aziziye+Sk+27C+48800+Köyceğiz+Muğla&z=17&output=embed" title="Harita"></iframe></div></div></header>
 <section><h2>Hakkımızda</h2>
 <p>Zeytinalanı Eczanesi olarak ilaç ve sağlık ürünlerinde güvenilir, hızlı ve güler yüzlü hizmet sunuyoruz. Kasım 2026 sonunda Ecz. Mustafa Usta işletmesinde hizmete açıldık. Reçeteli ilaçlar, dermokozmetik, anne-bebek ürünleri ve vitamin takviyeleri için bize uğrayabilirsiniz.</p>
 <div class="grid">
@@ -58,8 +68,25 @@ footer{background:var(--d);color:#fff;text-align:center;padding:20px;font-size:.
 <b>Telefon:</b> <a href="tel:+905358901848">0535 890 18 48</a></p>
 <table><tr><td>Pazartesi – Cuma</td><td>08:30 – 19:00</td></tr>
 <tr><td>Cumartesi – Pazar</td><td>Nöbetçi eczane için <a href="https://www.eczaneler.gen.tr/nobetci-mugla-koycegiz" target="_blank" rel="noopener">tıklayın</a></td></tr></table></div></section>
-<section><h2>Konum</h2>
-<iframe loading="lazy" src="https://www.google.com/maps?q=Zeytinalanı+Eczanesi+Aziziye+Sk+27C+48800+Köyceğiz+Muğla&z=17&output=embed" title="Harita"></iframe>
-<p style="text-align:center"><a class="btn" style="background:var(--g);color:#fff" href="https://www.google.com/maps/dir/?api=1&destination=Zeytinalanı+Eczanesi+Aziziye+Sk+27C+48800+Köyceğiz+Muğla" target="_blank" rel="noopener">Google Maps ile Yol Tarifi</a>
-<a class="btn" style="background:var(--d);color:#fff" href="https://maps.apple.com/?daddr=Zeytinalanı+Eczanesi+Aziziye+Sk+27C+48800+Köyceğiz+Muğla">Apple Maps</a></p></section>
-<footer>© Zeytinalanı Eczanesi · Köyceğiz, Muğla</footer></body></html>
+
+<footer>© Zeytinalanı Eczanesi · Köyceğiz, Muğla</footer><script>
+(function(){
+var A=[null,[8,30,19,0],[8,30,19,0],[8,30,19,0],[8,30,19,0],[8,30,19,0],null];
+var G=["Pazar","Pazartesi","Salı","Çarşamba","Perşembe","Cuma","Cumartesi"];
+function pad(n){return n<10?"0"+n:""+n}
+function t(h,m){return pad(h)+":"+pad(m)}
+function guncelle(){
+var p=new Intl.DateTimeFormat("en-US",{timeZone:"Europe/Istanbul",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date());
+var o={};p.forEach(function(x){o[x.type]=x.value});
+var d={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[o.weekday];
+var h=parseInt(o.hour,10)%24,m=parseInt(o.minute,10),n=h*60+m,e=document.getElementById("durum"),a=A[d];
+if(a&&n>=a[0]*60+a[1]&&n<a[2]*60+a[3]){e.className="durum acik";e.textContent="🟢 Şu an AÇIK · Kapanış "+t(a[2],a[3]);return}
+var g=0,s2="";
+if(a&&n<a[0]*60+a[1]){s2="bugün "+t(a[0],a[1]);}
+else{for(g=1;g<=7;g++){var x=A[(d+g)%7];if(x){s2=(g==1?"yarın":G[(d+g)%7])+" "+t(x[0],x[1]);break}}}
+e.className="durum kapali";e.textContent="🔴 Şu an KAPALI · Açılış: "+s2;
+}
+guncelle();setInterval(guncelle,60000);
+})();
+</script>
+</body></html>
